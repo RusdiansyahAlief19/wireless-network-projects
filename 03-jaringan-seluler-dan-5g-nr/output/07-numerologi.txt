@@ -1,0 +1,19 @@
+$ python -B nr.py numerologi
+numerologi: SCS = 15 x 2^mu kHz; slot = 1 / 2^mu ms; slot per frame 10 ms = 10 x 2^mu; 14 simbol per slot (CP normal)
+ mu  SCS(kHz)  slot(ms)  slot/frame  simbol(us)  lebar RB(kHz)
+  0        15    1.0000          10       71.43            180
+  1        30    0.5000          20       35.71            360
+  2        60    0.2500          40       17.86            720
+  3       120    0.1250          80        8.93           1440
+  4       240    0.0625         160        4.46           2880
+RINGKAS {"0": {"rb_khz": 180, "scs": 15, "simbol_us": 71.43, "slot_frame": 10, "slot_ms": 1.0}, "1": {"rb_khz": 360, "scs": 30, "simbol_us": 35.71, "slot_frame": 20, "slot_ms": 0.5}, "2": {"rb_khz": 720, "scs": 60, "simbol_us": 17.86, "slot_frame": 40, "slot_ms": 0.25}, "3": {"rb_khz": 1440, "scs": 120, "simbol_us": 8.93, "slot_frame": 80, "slot_ms": 0.125}, "4": {"rb_khz": 2880, "scs": 240, "simbol_us": 4.46, "slot_frame": 160, "slot_ms": 0.0625}}
+
+$ python -B nr.py rb
+rb: N_RB ~ floor((1 - guard) x BW / (12 x SCS)); guard = 10 persen (asumsi); nilai tabel 3GPP: Perlu verifikasi
+ BW(MHz)   mu=0   mu=1   mu=2
+      10     50     25     12
+      20    100     50     25
+      50    250    125     62
+     100    500    250    125
+RINGKAS {"10": {"mu0": 50, "mu1": 25, "mu2": 12}, "100": {"mu0": 500, "mu1": 250, "mu2": 125}, "20": {"mu0": 100, "mu1": 50, "mu2": 25}, "50": {"mu0": 250, "mu1": 125, "mu2": 62}}
+

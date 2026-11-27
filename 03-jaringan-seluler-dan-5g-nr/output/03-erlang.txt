@@ -1,0 +1,14 @@
+$ python -B seluler.py erlang
+erlang: trafik yang dapat dilayani pada blocking 2 persen (Erlang-B); 420 kanal total (asumsi)
+ kanal  A (Erlang)  A per kanal
+    10        5.08        0.508
+    20       13.18        0.659
+    35       26.43        0.755
+    60       49.64        0.827
+   105       92.82        0.884
+   140      126.98        0.907
+sel omni N=7 (60 kanal): 49.64 Erlang; sel 3 sektor N=4 (35 kanal per sektor): 79.30 Erlang per sel
+peningkatan kapasitas per sel dari sektorisasi: 59.7 persen
+blocking beban 50 Erlang pada 60 kanal: 0.0217; beban sama pada 3 sektor x 35 kanal (16,7 Erlang per sektor): 0.000033
+RINGKAS {"10": {"efisiensi": 0.508, "erlang": 5.08}, "105": {"efisiensi": 0.884, "erlang": 92.82}, "140": {"efisiensi": 0.907, "erlang": 126.98}, "20": {"efisiensi": 0.659, "erlang": 13.18}, "35": {"efisiensi": 0.755, "erlang": 26.43}, "60": {"efisiensi": 0.827, "erlang": 49.64}, "blok_50_60": 0.0217, "blok_sektor": 3.3e-05, "naik_persen": 59.7, "omni7": 49.64, "sektor4": 79.3}
+

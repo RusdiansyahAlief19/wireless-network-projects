@@ -1,0 +1,20 @@
+$ python -B nr.py laju
+laju: R = lapis x Qm x kode x N_RB x 12 x 14 x (1000 x 2^mu) x (1 - overhead) x pecahan DL; overhead 0.14, DL 0.7 (asumsi)
+skenario                             BW  mu  N_RB  lapis  Qm  kode   Mb/dtk
+FR1 100 MHz, 4 lapis, 256QAM        100   1   250      4   8  0.75   1213.6
+FR1 100 MHz, 2 lapis, 64QAM         100   1   250      2   6  0.65    394.4
+FR1 20 MHz, 2 lapis, 64QAM           20   0   100      2   6  0.65     78.9
+FR1 20 MHz, 1 lapis, QPSK            20   0   100      1   2  0.50     10.1
+FR2 100 MHz, 2 lapis, 64QAM         100   3    62      2   6  0.65    391.3
+RINGKAS {"FR1 100 MHz, 2 lapis, 64QAM": {"mbps": 394.4, "nrb": 250}, "FR1 100 MHz, 4 lapis, 256QAM": {"mbps": 1213.6, "nrb": 250}, "FR1 20 MHz, 1 lapis, QPSK": {"mbps": 10.1, "nrb": 100}, "FR1 20 MHz, 2 lapis, 64QAM": {"mbps": 78.9, "nrb": 100}, "FR2 100 MHz, 2 lapis, 64QAM": {"mbps": 391.3, "nrb": 62}}
+
+$ python -B nr.py latensi
+latensi: antarmuka udara satu arah ~ (tunggu penjadwalan 0.5 slot) + 1 slot kirim + 1 slot proses; HARQ: tiap retransmisi menambah 4 slot
+ mu  slot(ms)  tanpa retx(ms)  1 retx(ms)  2 retx(ms)
+  0     1.000           2.500       6.500      10.500
+  1     0.500           1.250       3.250       5.250
+  2     0.250           0.625       1.625       2.625
+  3     0.125           0.312       0.812       1.312
+catatan: model kasar; latensi end-to-end URLLC mencakup RAN, transport, dan core (tidak dimodelkan)
+RINGKAS {"0": {"dua": 10.5, "nol": 2.5, "satu": 6.5}, "1": {"dua": 5.25, "nol": 1.25, "satu": 3.25}, "2": {"dua": 2.625, "nol": 0.625, "satu": 1.625}, "3": {"dua": 1.312, "nol": 0.312, "satu": 0.812}}
+

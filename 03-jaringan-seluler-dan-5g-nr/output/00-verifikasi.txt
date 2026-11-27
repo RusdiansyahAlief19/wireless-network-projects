@@ -1,0 +1,37 @@
+$ python --version
+Python 3.10.11
+
+$ python -B uji_lab.py
+LULUS D/R = sqrt(3N): N=7 menghasilkan 4,583
+LULUS SIR gamma=4 pada N=7 sekitar 18,66 dB
+LULUS SIR monoton naik terhadap N
+LULUS N minimum untuk 18 dB: 19 pada gamma 3 dan 7 pada gamma 4
+LULUS kanal per sel = 420 / N
+LULUS N minimum: omni 7, sektor 120 derajat 4, sektor 60 derajat 3
+LULUS sektorisasi menaikkan SIR pada N yang sama
+LULUS Erlang-B 2 persen: 60 kanal = 49,64 Erlang
+LULUS Erlang-B 2 persen: 35 kanal = 26,43 Erlang
+LULUS sel 3 sektor (N=4) melayani 79,3 Erlang; kenaikan sekitar 59,7 persen
+LULUS efisiensi trunking naik terhadap jumlah kanal
+LULUS blocking 50 Erlang pada 60 kanal sekitar 0,0217
+LULUS pemecahan sel faktor 2: 4 kali sel dan daya turun 12 dB
+LULUS jejak: jumlah handover bilangan bulat tak negatif
+LULUS tanpa histeresis dan TTT: handover terbanyak
+LULUS histeresis 10 dB dan TTT 640 ms: ping-pong paling sedikit
+LULUS histeresis dan TTT besar menaikkan peluang RLF
+LULUS ping-pong tidak melebihi jumlah handover
+LULUS mu=1: SCS 30 kHz, slot 0,5 ms, 20 slot per frame
+LULUS lebar RB = 12 x SCS
+LULUS N_RB 100 MHz pada 30 kHz = 250
+LULUS laju FR1 100 MHz 4 lapis 256QAM sekitar 1213,6 Mb/dtk
+LULUS laju turun bila lapis dan modulasi turun
+LULUS latensi udara mu=0 tanpa retransmisi 2,5 ms; mu=3 0,312 ms
+LULUS satu retransmisi HARQ menambah 4 slot (mu=1: 2 ms)
+LULUS irisan: URLLC terjamin saat lonjakan, bersama tidak stabil
+LULUS kondisi normal: irisan dan bersama setara
+LULUS S1 dan S3 mengalami kongesti PRB; S2 tidak
+LULUS anomali handover hanya pada S2
+LULUS jam puncak seluruh sel pada 20
+
+SEMUA UJI LULUS
+

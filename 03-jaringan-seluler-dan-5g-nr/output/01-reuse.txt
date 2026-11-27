@@ -1,0 +1,15 @@
+$ python -B seluler.py reuse
+reuse: N = i^2 + ij + j^2; D/R = sqrt(3N); SIR = (D/R)^gamma / 6 (tingkat pertama, interferer jarak sama); 420 kanal total (asumsi)
+  N    D/R   SIR g=3   SIR g=4  kanal/sel
+  1  1.732     -0.62      1.76      420.0
+  3  3.000      6.53     11.30      140.0
+  4  3.464      8.41     13.80      105.0
+  7  4.583     12.05     18.66       60.0
+  9  5.196     13.69     20.85       46.7
+ 12  6.000     15.56     23.34       35.0
+ 13  6.245     16.08     24.04       32.3
+ 19  7.550     18.56     27.34       22.1
+N minimum untuk SIR >= 18 dB pada gamma = 3: 19
+N minimum untuk SIR >= 18 dB pada gamma = 4: 7
+RINGKAS {"1": {"dr": 1.732, "kanal": 420.0, "sir3": -0.62, "sir4": 1.76}, "12": {"dr": 6.0, "kanal": 35.0, "sir3": 15.56, "sir4": 23.34}, "13": {"dr": 6.245, "kanal": 32.3, "sir3": 16.08, "sir4": 24.04}, "19": {"dr": 7.55, "kanal": 22.1, "sir3": 18.56, "sir4": 27.34}, "3": {"dr": 3.0, "kanal": 140.0, "sir3": 6.53, "sir4": 11.3}, "4": {"dr": 3.464, "kanal": 105.0, "sir3": 8.41, "sir4": 13.8}, "7": {"dr": 4.583, "kanal": 60.0, "sir3": 12.05, "sir4": 18.66}, "9": {"dr": 5.196, "kanal": 46.7, "sir3": 13.69, "sir4": 20.85}, "nmin_g3": 19, "nmin_g4": 7}
+

@@ -1,0 +1,9 @@
+$ python -B nr.py irisan
+irisan: kapasitas 100 unit; irisan eMBB (min 40), URLLC (min 20), mMTC (min 10); URLLC: kedatangan 20 paket/ms, layanan 2 paket/ms per unit; ambang tunda 0,1 ms (asumsi)
+skenario               beban eMBB  URLLC unit (bersama)  tunda (ms)  URLLC unit (irisan)  tunda (ms)
+normal                         60                  22.0        0.04                 22.0        0.04
+ramai                         120                  14.3        0.12                 20.7        0.05
+lonjakan                      300                   6.6         inf                 20.2        0.05
+catatan: irisan memberi jaminan minimum sehingga URLLC terisolasi dari lonjakan eMBB; harga: kapasitas tidak terpakai bila irisan lain menganggur
+RINGKAS {"lonjakan": {"bersama_tunda": null, "bersama_unit": 6.6, "irisan_tunda": 0.05, "irisan_unit": 20.2}, "normal": {"bersama_tunda": 0.04, "bersama_unit": 22, "irisan_tunda": 0.04, "irisan_unit": 22}, "ramai": {"bersama_tunda": 0.12, "bersama_unit": 14.3, "irisan_tunda": 0.05, "irisan_unit": 20.7}}
+

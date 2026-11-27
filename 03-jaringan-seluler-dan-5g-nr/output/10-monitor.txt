@@ -1,0 +1,15 @@
+$ python -B monitor.py buat
+log tertulis: D:\Coolyeah\SEM5\jarnir\wireless-network-projects\_work\seluler\data\log_sel.csv (120 baris, 24 jam x 5 sel)
+
+$ python -B monitor.py analisis
+baris: 120; ambang: PRB > 80 persen = kongesti; SINR < 5 dB = kualitas buruk; handover gagal > 3 persen = anomali
+sel  rat  jam_kongesti  prb_maks  sinr_rata  sinr_min  hof_rata  jam_puncak
+S1   NR              4      96.9       15.7       7.3      1.47          20
+S2   NR              0      56.7       18.3      13.6      5.00          20
+S3   LTE             2      84.5       16.6      10.0      1.40          20
+S4   LTE             0      53.5       18.9      15.8      1.46          20
+S5   NR              0      32.2       14.0      11.2      1.43          20
+sel dengan SINR di bawah ambang: -
+sel dengan anomali handover: ['S2']
+RINGKAS {"S1": {"hof_rata": 1.47, "jam_kongesti": 4, "jam_puncak": 20, "prb_maks": 96.9, "sinr_rata": 15.7}, "S2": {"hof_rata": 5.0, "jam_kongesti": 0, "jam_puncak": 20, "prb_maks": 56.7, "sinr_rata": 18.3}, "S3": {"hof_rata": 1.4, "jam_kongesti": 2, "jam_puncak": 20, "prb_maks": 84.5, "sinr_rata": 16.6}, "S4": {"hof_rata": 1.46, "jam_kongesti": 0, "jam_puncak": 20, "prb_maks": 53.5, "sinr_rata": 18.9}, "S5": {"hof_rata": 1.43, "jam_kongesti": 0, "jam_puncak": 20, "prb_maks": 32.2, "sinr_rata": 14.0}, "anomali_ho": ["S2"], "buruk_sinr": []}
+

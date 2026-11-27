@@ -9,6 +9,7 @@ bukti.
 |---|--------|-------------|
 | 01 | [Sinyal, Propagasi, dan Taksonomi Nirkabel](01-sinyal-propagasi-dan-taksonomi/) | SQNR dan aliasing, BER BPSK, rugi ruang bebas (FSPL), anggaran tautan, Shannon, latensi satelit, ketahanan topologi, pemilihan teknologi, survei kanal Wi-Fi |
 | 02 | [Analisis Wi-Fi 802.11: Frame, Airtime, DCF, dan WPA2](02-analisis-wifi-802.11/) | Penguraian frame pcap, airtime dan efisiensi MAC, CSMA/CA lawan model Bianchi, node tersembunyi dan RTS/CTS, verifikasi MIC handshake 4 arah, perencanaan kanal sebagai pewarnaan graf |
+| 03 | [Jaringan Seluler dan Pemodelan 5G NR](03-jaringan-seluler-dan-5g-nr/) | Penggunaan ulang frekuensi dan SIR, sektorisasi, kapasitas Erlang-B, pemecahan sel, handover (histeresis dan TTT), numerologi dan laju 5G NR, irisan jaringan, analisis log sel |
 
 ## Struktur tiap proyek
 

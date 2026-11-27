@@ -1,0 +1,17 @@
+$ python -B seluler.py sektor
+sektor: interferer tingkat pertama 6 (omni), 2 (sektor 120 derajat), 1 (sektor 60 derajat); gamma = 4; ambang 18 dB (asumsi)
+  N     omni  120 der   60 der
+  1     1.76     6.53     9.54
+  3    11.30    16.07    19.08
+  4    13.80    18.57    21.58
+  7    18.66    23.43    26.44
+  9    20.85    25.62    28.63
+ 12    23.34    28.12    31.13
+ 13    24.04    28.81    31.82
+ 19    27.34    32.11    35.12
+N minimum (omni): 7; kanal per sel 60.0
+N minimum (s120): 4; kanal per sel 105.0
+N minimum (s60): 3; kanal per sel 140.0
+catatan: sektorisasi menurunkan N minimum sehingga kanal per sel naik, tetapi kanal dibagi per sektor (kehilangan trunking, lihat erlang)
+RINGKAS {"1": {"omni": 1.76, "s120": 6.53, "s60": 9.54}, "12": {"omni": 23.34, "s120": 28.12, "s60": 31.13}, "13": {"omni": 24.04, "s120": 28.81, "s60": 31.82}, "19": {"omni": 27.34, "s120": 32.11, "s60": 35.12}, "3": {"omni": 11.3, "s120": 16.07, "s60": 19.08}, "4": {"omni": 13.8, "s120": 18.57, "s60": 21.58}, "7": {"omni": 18.66, "s120": 23.43, "s60": 26.44}, "9": {"omni": 20.85, "s120": 25.62, "s60": 28.63}, "nmin_omni": 7, "nmin_s120": 4, "nmin_s60": 3}
+
