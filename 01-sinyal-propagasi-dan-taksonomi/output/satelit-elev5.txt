@@ -1,0 +1,9 @@
+$ python -B nirkabel.py satelit --elevasi 5
+satelit: RTT minimum = 4h/c (satelit tepat di atas); satu arah terminal-ke-stasiun bumi = 2h/c; fraksi cakupan pada elevasi minimum 5 derajat (asumsi)
+Orbit             RTT min (ms)  satu arah (ms)  cakupan 0 deg  cakupan 5 deg  satelit min (batas bawah)
+LEO 500 km                 6.7             3.3         0.0364         0.0232                         44
+LEO 2.000 km              26.7            13.3         0.1195         0.0939                         11
+MEO 8.062 km             107.6            53.8         0.2793         0.2418                          5
+GEO 35.786 km            477.5           238.7         0.4244         0.3819                          3
+n_min = ceil(1 / fraksi cakupan): batas bawah geometris untuk menutup seluruh permukaan; konstelasi nyata memerlukan lebih banyak (tumpang tindih, kemiringan orbit)
+RINGKAS {"orbit": {"GEO 35.786 km": {"cakupan0": 0.4244, "cakupan_eps": 0.3819, "h_km": 35786.0, "n_min": 3, "rtt_ms": 477.5, "satu_arah_ms": 238.7}, "LEO 2.000 km": {"cakupan0": 0.1195, "cakupan_eps": 0.0939, "h_km": 2000.0, "n_min": 11, "rtt_ms": 26.7, "satu_arah_ms": 13.3}, "LEO 500 km": {"cakupan0": 0.0364, "cakupan_eps": 0.0232, "h_km": 500.0, "n_min": 44, "rtt_ms": 6.7, "satu_arah_ms": 3.3}, "MEO 8.062 km": {"cakupan0": 0.2793, "cakupan_eps": 0.2418, "h_km": 8062.0, "n_min": 5, "rtt_ms": 107.6, "satu_arah_ms": 53.8}}}

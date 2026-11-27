@@ -1,0 +1,6 @@
+$ python -B wifi_dcf.py bianchi --n 5
+n=5 tau=0.07615 p=0.27154 Ptr=0.32701 Ps=0.84817 throughput=29.542 Mb/s
+
+$ python -B wifi_dcf.py bianchi --n 20
+n=20 tau=0.03392 p=0.48087 Ptr=0.49848 Ps=0.70644 throughput=25.301 Mb/s
+

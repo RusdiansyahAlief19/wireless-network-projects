@@ -1,0 +1,12 @@
+$ python -B nirkabel.py topologi --ms-per-hop 8
+topologi: ketahanan = fraksi pasangan node hidup yang masih dapat berkomunikasi setelah node gagal; latensi = hop x 8 ms (asumsi)
+Topologi                    gagal 1 node: min   rerata  gagal 2 node: min   rerata  hop rerata
+Infrastruktur (AP + 12)                0.0000   0.9231             0.0000   0.8462       2.000
+Mesh grid 4 x 3 (12)                   1.0000   1.0000             0.8000   0.9879       2.333
+infrastruktur: AP gagal -> 0.0000; satu klien gagal -> 1.0000; mesh: hop maksimum 5 (latensi 40 ms) berbanding 2 hop (latensi 16 ms)
+ad-hoc: 12 node acak pada area 100 x 100 m; fraksi pasangan terhubung langsung (satu hop) berbanding lewat multi-hop (200 penempatan)
+ Jangkauan (m)   satu hop  multi-hop
+            30      0.214      0.455
+            50      0.485      0.979
+            70      0.747      1.000
+RINGKAS {"adhoc": {"30": {"multi_hop": 0.455, "satu_hop": 0.214}, "50": {"multi_hop": 0.979, "satu_hop": 0.485}, "70": {"multi_hop": 1.0, "satu_hop": 0.747}}, "bintang": {"gagal1_min": 0.0, "gagal1_rerata": 0.9231, "gagal2_min": 0.0, "gagal2_rerata": 0.8462, "gagal_ap": 0.0, "gagal_klien": 1.0, "hop_antarklien": 2.0}, "mesh": {"gagal1_min": 1.0, "gagal1_rerata": 1.0, "gagal2_min": 0.8, "gagal2_rerata": 0.9879, "hop_maks": 5, "hop_rerata": 2.333}}

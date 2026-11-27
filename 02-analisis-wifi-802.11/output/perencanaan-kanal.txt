@@ -1,0 +1,24 @@
+$ python -B wifi_chan.py --R 15
+24 AP, jarak grid 15.0 m, R=15.0 m, pita 2.4 GHz
+semua sama       {'ko_kanal': 38, 'kanal_bersebelahan': 0, 'total': 38, 'domain_rata2': 3.1666666666666665}
+acak (rata2 200x) 12.7  rentang 5-22
+rakus            {'ko_kanal': 0, 'kanal_bersebelahan': 0, 'total': 0, 'domain_rata2': 0.0}
+
+$ python -B wifi_chan.py --R 25
+24 AP, jarak grid 15.0 m, R=25.0 m, pita 2.4 GHz
+semua sama       {'ko_kanal': 68, 'kanal_bersebelahan': 0, 'total': 68, 'domain_rata2': 5.666666666666667}
+acak (rata2 200x) 22.8  rentang 15-38
+rakus            {'ko_kanal': 12, 'kanal_bersebelahan': 0, 'total': 12, 'domain_rata2': 1.0}
+
+$ python -B wifi_chan.py --pita 5 --R 25 --m 9
+24 AP, jarak grid 15.0 m, R=25.0 m, pita 5 GHz, 9 kanal
+semua sama       {'ko_kanal': 68, 'kanal_bersebelahan': 0, 'total': 68, 'domain_rata2': 5.666666666666667}
+acak (rata2 200x) 7.3  rentang 1-16
+rakus            {'ko_kanal': 0, 'kanal_bersebelahan': 0, 'total': 0, 'domain_rata2': 0.0}
+
+$ python -B wifi_chan.py --pita 5 --R 25 --m 4
+24 AP, jarak grid 15.0 m, R=25.0 m, pita 5 GHz, 4 kanal
+semua sama       {'ko_kanal': 68, 'kanal_bersebelahan': 0, 'total': 68, 'domain_rata2': 5.666666666666667}
+acak (rata2 200x) 16.7  rentang 9-29
+rakus            {'ko_kanal': 0, 'kanal_bersebelahan': 0, 'total': 0, 'domain_rata2': 0.0}
+

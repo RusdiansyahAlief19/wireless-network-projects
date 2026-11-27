@@ -1,0 +1,25 @@
+langkah,besaran,prediksi,hasil,selisih,catatan
+l-blok,SQNR kuantisasi 8 bit (dB),49.92,49.80,-0.12,"teori 49,92; terukur sedikit lebih kecil karena galat kuantisasi sinus tidak persis seragam"
+l-blok,"Laju data mentah suara 4 kHz, 12 bit per sampel (bps)",96000,96000,0,sesuai
+l-blok,Frekuensi tampak nada 5000 Hz dicuplik pada 8 kHz (Hz),3000,3000,0,sesuai
+l-blok,BER BPSK pada Eb/N0 4 dB (terukur),0.0125,0.01287,0.00037,"teori 0,012501; selisih wajar karena 200.000 bit, benih 7"
+l-rf,"Panjang gelombang pada 2,4 GHz (cm)",12.49,12.49,0,sesuai
+l-rf,"FSPL pada 100 m dan 2,4 GHz (dB)",80.05,80.05,0,sesuai
+l-rf,"Selisih FSPL 1 km antara 3,5 GHz dan 900 MHz (dB)",11.80,11.80,0,sesuai
+l-anggaran,Anggaran redaman maksimum BLE (dB),90,90.0,0,sesuai
+l-anggaran,Anggaran redaman maksimum LoRaWAN (dB),151,151.0,0,sesuai
+l-anggaran,Jangkauan BLE pada n = 3 (m),46.2,46.2,0,sesuai
+l-anggaran,Jangkauan LoRaWAN pada n = 3 (km),9.83,9.83,0,sesuai
+l-anggaran,Kapasitas Shannon 20 MHz pada SNR 20 dB (Mbps),133.2,133.2,0,sesuai
+l-satelit,RTT minimum GEO (ms),477.5,477.5,0,sesuai
+l-satelit,RTT minimum LEO 500 km (ms),6.67,6.7,0.03,"keluaran dibulatkan 1 desimal (6,67)"
+l-satelit,Jumlah satelit minimum LEO 500 km (batas bawah),67,67,0,sesuai
+l-topologi,Fraksi pasangan terhubung setelah AP gagal (infrastruktur),0.00,0.0000,0,sesuai
+l-topologi,Fraksi pasangan terhubung pada kegagalan dua node terburuk (mesh 4 x 3),0.75,0.8000,0.05,prediksi terlalu pesimis; grid 4x3 masih banyak jalur alternatif
+l-topologi,Fraksi pasangan terhubung multi-hop pada jangkauan 50 m (ad-hoc),0.85,0.979,0.129,prediksi terlalu pesimis; multi-hop menyambungkan hampir semua pasangan
+l-klasifikasi,Kategori terpilih untuk S3 Smart parking,LPWAN,LPWAN,0,sesuai
+l-klasifikasi,Kategori terpilih untuk S6 Kamera pengawas halaman parkir,WLAN,WLAN,0,sesuai
+l-klasifikasi,Skenario yang berubah pilihannya bila bobot jangkauan 4,S6,S6,0,sesuai
+l-survei,Kanal dengan AP terbanyak,6,6,0,sesuai
+l-survei,Kanal paling sepi menurut interferensi terbobot (semua 1-13),13,1,beda,meleset: kanal tepi 1 lebih sepi daripada 13 meski AP-nya 7
+l-survei,"Kanal paling sepi di antara 1, 6, dan 11",11,1,beda,meleset: kanal 11 berAP paling sedikit tetapi bukan paling sepi

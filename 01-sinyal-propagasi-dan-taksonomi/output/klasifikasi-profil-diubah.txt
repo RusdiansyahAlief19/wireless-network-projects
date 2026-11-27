@@ -1,0 +1,24 @@
+$ diff nirkabel.py nirkabel_ubah.py
+223c223
+< PROFIL = {"WPAN": (1, 3, 2, 1, 1), "WLAN": (1.5, 2, 3, 1.5, 2), "WWAN": (3, 1.5, 3, 3, 4), "LPWAN": (3, 4, 1, 2, 1), "Satelit": (4, 2, 2.5, 4, 3)}
+---
+> PROFIL = {"WPAN": (1, 3, 2, 1, 1), "WLAN": (2, 2, 3, 1.5, 2), "WWAN": (3, 1.5, 3, 3, 4), "LPWAN": (3, 4, 1, 2, 1), "Satelit": (4, 2, 2.5, 4, 3)}
+$ python -B nirkabel_ubah.py klasifikasi
+klasifikasi: penalti = sum bobot x kekurangan (jangkauan, efisiensi daya, laju, mobilitas) + bobot x kelebihan biaya; kategori penalti terkecil dipilih (seri: biaya terendah)
+profil ordinal (1 rendah ... 4 sangat tinggi) adalah penilaian penyusun yang mengikuti Tabel 1.6 modul; mobilitas adalah tambahan penyusun
+Skenario                               pilihan       WPAN     WLAN     WWAN    LPWAN  Satelit
+S1 Akses internet gedung kuliah        WLAN          5.00     0.00     0.00     6.00     2.00
+S2 Pelacakan aset laboratorium         WPAN          0.00     1.00     2.50     2.00     3.00
+S3 Smart parking                       LPWAN         5.00     4.00     3.50     0.00     4.00
+S4 Shuttle bus kampus                  WWAN         10.00     6.00     0.00     8.00     3.00
+S5 Kampus cabang terpencil             Satelit       6.00     4.00     2.00     4.00     0.00
+S6 Kamera pengawas halaman parkir      WLAN          4.00     0.00     1.00     4.00     3.00
+A Tinggi muka air sungai               LPWAN         5.00     4.00     3.50     0.00     4.00
+B Sensor ruang rapat                   WPAN          0.00     1.50     3.50     3.00     4.00
+C Telemetri kendaraan lintas wilayah   WWAN         10.00     6.00     0.00     8.00     3.00
+sensitivitas terhadap bobot: skenario yang pilihannya berubah
+  semua bobot 1                            tidak ada perubahan
+  biaya diutamakan (bobot biaya 4)         tidak ada perubahan
+  laju diutamakan (bobot laju 4)           tidak ada perubahan
+  daya diutamakan (bobot efisiensi 4)      tidak ada perubahan
+  jangkauan diutamakan (bobot jangkauan 4) tidak ada perubahan

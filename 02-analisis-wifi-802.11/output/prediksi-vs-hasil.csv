@@ -1,0 +1,24 @@
+langkah,besaran,prediksi,hasil,selisih,catatan
+L2,Urutan frame sesi bergabung WPA2,Beacon > Probe Req/Resp > Auth x2 > Assoc Req/Resp > EAPOL 4 pesan; tiap unicast diikuti ACK,"Beacon x3 > Probe Req/Resp > Auth x2 > Assoc Req/Resp > EAPOL 4 pesan (frame 16,18,20,22); unicast diikuti ACK",sesuai,sesuai
+L2,Rasio Retry data dcf4.pcap (%),sekitar 20,22.24,2.24,prediksi kasar
+L3,"Throughput 1500 B, 54 Mb/s (Mb/s)",30.50,30.50,0,sesuai
+L3,"Throughput 200 B, 54 Mb/s (Mb/s)",7.94,7.94,0,sesuai
+L3,"Throughput 1500 B, 6 Mb/s (Mb/s)",5.39,5.39,0,sesuai
+L3,"Throughput 1500 B, 54 Mb/s, RTS/CTS (Mb/s)",24.92,24.92,0,sesuai
+L4,Arah throughput agregat saat n naik,turun perlahan,naik sedikit di n=2 lalu turun,sebagian,"n=2 30,794 > n=1 30,511 (sim)"
+L4,Arah peluang tabrakan saat n naik,naik,naik,0,sesuai
+L4,Peluang tabrakan n = 5 (model),0.30,0.2715,-0.0285,
+L4,Peluang tabrakan n = 20 (model),0.50,0.4809,-0.0191,
+L4,Throughput agregat n = 20 (Mb/s),26,25.277,-0.723,
+L5,RTS/CTS menolong pada 1500 B tersembunyi?,ya,ya,0,sesuai
+L5,RTS/CTS menolong pada 200 B tersembunyi?,tidak,tidak,0,sesuai
+L5,RTS/CTS menolong pada 1500 B saling dengar?,tidak,tidak,0,sesuai
+L6,MIC bila frasa sandi salah,TIDAK COCOK,TIDAK COCOK,0,sesuai
+L7,"Konflik semua sama, 2,4 GHz, R = 15 m",38,38,0,sesuai
+L7,"Konflik acak, 2,4 GHz, R = 15 m",12.7,12.7,0,sesuai
+L7,"Konflik rakus, 2,4 GHz, R = 15 m",0,0,0,sesuai
+L7,"Konflik semua sama, R = 25 m",68,68,0,sesuai
+L7,"Konflik rakus, 2,4 GHz, R = 25 m",10,12,2,rakus 3 kanal tak cukup pada graf R=25
+L7,"Konflik rakus, 5 GHz, R = 25 m, 9 kanal",0,0,0,sesuai
+L7,"Konflik rakus, 5 GHz, R = 25 m, 4 kanal",0,0,0,sesuai
+L8,RTS dibanding CTS pada h4 --rts,RTS > CTS,RTS 1522 > CTS 1010,sesuai,512 RTS tak berbalas = tabrakan

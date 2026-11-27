@@ -1,0 +1,19 @@
+$ python -B nirkabel.py survei
+survei: 24 titik akses fiktif (data sintetis, benih 7), lebar 20 MHz; interferensi pada kanal c = jumlah daya (mW) x tumpang tindih(selisih kanal) dari semua AP
+jumlah AP per kanal: 1:7, 3:1, 4:1, 6:8, 8:1, 9:1, 11:4, 13:1
+ Kanal   interferensi (dBm)
+     1               -51.11
+     2               -48.64
+     3               -46.74
+     4               -45.43
+     5               -46.28
+     6               -46.83
+     7               -48.29
+     8               -48.53
+     9               -47.10
+    10               -46.76
+    11               -46.16
+    12               -47.64
+    13               -49.91
+kanal paling sepi (semua 1-13) = 1; paling sepi di antara 1, 6, 11 = 1; AP terkuat AP-21 (kanal 4, -46.0 dBm)
+RINGKAS {"interferensi": {"1": -51.11, "10": -46.76, "11": -46.16, "12": -47.64, "13": -49.91, "2": -48.64, "3": -46.74, "4": -45.43, "5": -46.28, "6": -46.83, "7": -48.29, "8": -48.53, "9": -47.1}, "jumlah_per_kanal": {"1": 7, "11": 4, "13": 1, "3": 1, "4": 1, "6": 8, "8": 1, "9": 1}, "pilih_161": 1, "pilih_semua": 1, "terkuat": {"kanal": 4, "nama": "AP-21", "rssi": -46.0}}

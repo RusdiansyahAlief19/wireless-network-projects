@@ -1,0 +1,19 @@
+$ python -B wifi_frames.py ringkas sesi_asosiasi.pcap
+  ACK                        16
+  Data                       11
+  Beacon                      3
+  Authentication              2
+  Probe Request               1
+  Probe Response              1
+  Association Request         1
+  Association Response        1
+total 36; data 11; data retry 1 (9.09%); FCS salah 0
+
+$ python -B wifi_frames.py buat-dcf dcf4.pcap --n 4 --durasi 0.5
+2844 frame ditulis ke dcf4.pcap; sukses=1243 percobaan=1601 tabrakan=357
+
+$ python -B wifi_frames.py ringkas dcf4.pcap
+  Data                     1601
+  ACK                      1243
+total 2844; data 1601; data retry 356 (22.24%); FCS salah 0
+

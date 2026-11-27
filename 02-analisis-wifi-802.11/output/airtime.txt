@@ -1,0 +1,44 @@
+$ python -B wifi_airtime.py --payload 1500 --rate 54
+payload 1500 B, laju PHY 54 Mb/s, akses dasar
+  DIFS         34.0 us
+  backoff      67.5 us
+  DATA        248.0 us
+  SIFS         16.0 us
+  ACK          28.0 us
+  total       393.5 us
+throughput lapisan MAC (payload): 30.50 Mb/s  = 56.5% dari laju PHY
+
+$ python -B wifi_airtime.py --payload 200 --rate 54
+payload 200 B, laju PHY 54 Mb/s, akses dasar
+  DIFS         34.0 us
+  backoff      67.5 us
+  DATA         56.0 us
+  SIFS         16.0 us
+  ACK          28.0 us
+  total       201.5 us
+throughput lapisan MAC (payload): 7.94 Mb/s  = 14.7% dari laju PHY
+
+$ python -B wifi_airtime.py --payload 1500 --rate 6
+payload 1500 B, laju PHY 6 Mb/s, akses dasar
+  DIFS         34.0 us
+  backoff      67.5 us
+  DATA       2064.0 us
+  SIFS         16.0 us
+  ACK          44.0 us
+  total      2225.5 us
+throughput lapisan MAC (payload): 5.39 Mb/s  = 89.9% dari laju PHY
+
+$ python -B wifi_airtime.py --payload 1500 --rate 54 --rts
+payload 1500 B, laju PHY 54 Mb/s, RTS/CTS
+  DIFS         34.0 us
+  backoff      67.5 us
+  RTS          28.0 us
+  SIFS1        16.0 us
+  CTS          28.0 us
+  SIFS2        16.0 us
+  DATA        248.0 us
+  SIFS3        16.0 us
+  ACK          28.0 us
+  total       481.5 us
+throughput lapisan MAC (payload): 24.92 Mb/s  = 46.2% dari laju PHY
+

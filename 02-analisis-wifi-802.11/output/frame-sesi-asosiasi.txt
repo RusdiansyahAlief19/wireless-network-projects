@@ -1,0 +1,26 @@
+$ python -B wifi_frames.py buat-sesi sesi_asosiasi.pcap
+36 frame ditulis ke sesi_asosiasi.pcap
+
+$ python -B wifi_frames.py baca sesi_asosiasi.pcap --maks 20
+ no   t(ms)  tipe                  retry  A1                A2                panjang  FCS
+   1    0.000  Beacon                0     ff:ff:ff:ff:ff:ff  02:11:22:33:44:55    84   ok
+   2  102.400  Beacon                0     ff:ff:ff:ff:ff:ff  02:11:22:33:44:55    84   ok
+   3  204.800  Beacon                0     ff:ff:ff:ff:ff:ff  02:11:22:33:44:55    84   ok
+   4  209.800  Probe Request         0     ff:ff:ff:ff:ff:ff  02:aa:bb:cc:dd:ee    47   ok
+   5  210.100  ACK                   0     02:aa:bb:cc:dd:ee  -                    14   ok
+   6  210.140  Probe Response        0     02:aa:bb:cc:dd:ee  02:11:22:33:44:55    84   ok
+   7  210.440  ACK                   0     02:11:22:33:44:55  -                    14   ok
+   8  210.480  Authentication        0     02:11:22:33:44:55  02:aa:bb:cc:dd:ee    34   ok
+   9  210.780  ACK                   0     02:aa:bb:cc:dd:ee  -                    14   ok
+  10  210.820  Authentication        0     02:aa:bb:cc:dd:ee  02:11:22:33:44:55    34   ok
+  11  211.120  ACK                   0     02:11:22:33:44:55  -                    14   ok
+  12  211.160  Association Request   0     02:11:22:33:44:55  02:aa:bb:cc:dd:ee    73   ok
+  13  211.460  ACK                   0     02:aa:bb:cc:dd:ee  -                    14   ok
+  14  211.500  Association Response  0     02:aa:bb:cc:dd:ee  02:11:22:33:44:55    44   ok
+  15  211.800  ACK                   0     02:11:22:33:44:55  -                    14   ok
+  16  211.840  Data                  0     02:aa:bb:cc:dd:ee  02:11:22:33:44:55   135   ok
+  17  212.140  ACK                   0     02:aa:bb:cc:dd:ee  -                    14   ok
+  18  212.180  Data                  0     02:11:22:33:44:55  02:aa:bb:cc:dd:ee   157   ok
+  19  212.480  ACK                   0     02:11:22:33:44:55  -                    14   ok
+  20  212.520  Data                  0     02:aa:bb:cc:dd:ee  02:11:22:33:44:55   157   ok
+

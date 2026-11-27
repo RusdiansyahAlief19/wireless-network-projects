@@ -1,0 +1,14 @@
+$ python -B wifi_hs.py verifikasi sesi_asosiasi.pcap --ssid LabWiFi --pass PraktikumJN07
+AP 02:11:22:33:44:55 STA 02:aa:bb:cc:dd:ee
+ANonce a54dca182530bb1d...  SNonce 3460be31201e69fe...
+MIC dihitung  d1801057fb27bd51322ee349af57e167
+MIC pada frame d1801057fb27bd51322ee349af57e167
+Hasil: COCOK, frasa sandi benar
+
+$ python -B wifi_hs.py verifikasi sesi_asosiasi.pcap --ssid LabWiFi --pass FrasaSalah
+AP 02:11:22:33:44:55 STA 02:aa:bb:cc:dd:ee
+ANonce a54dca182530bb1d...  SNonce 3460be31201e69fe...
+MIC dihitung  761b5a5b5928b6908039d079e0ae01fd
+MIC pada frame d1801057fb27bd51322ee349af57e167
+Hasil: TIDAK COCOK
+

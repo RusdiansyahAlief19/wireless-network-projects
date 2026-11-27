@@ -1,0 +1,18 @@
+$ python -B wifi_frames.py baca sesi_asosiasi.pcap --maks 60
+  20  212.520  Data                  0     02:aa:bb:cc:dd:ee  02:11:22:33:44:55   157   ok
+  21  212.820  ACK                   0     02:aa:bb:cc:dd:ee  -                    14   ok
+  22  212.860  Data                  0     02:11:22:33:44:55  02:aa:bb:cc:dd:ee   135   ok
+  23  213.160  ACK                   0     02:11:22:33:44:55  -                    14   ok
+  24  213.200  Data                  0     02:11:22:33:44:55  02:aa:bb:cc:dd:ee   156   ok
+  25  213.500  ACK                   0     02:aa:bb:cc:dd:ee  -                    14   ok
+  26  213.900  Data                  0     02:11:22:33:44:55  02:aa:bb:cc:dd:ee   156   ok
+  27  214.200  ACK                   0     02:aa:bb:cc:dd:ee  -                    14   ok
+  28  214.600  Data                  0     02:11:22:33:44:55  02:aa:bb:cc:dd:ee   156   ok
+  29  214.900  ACK                   0     02:aa:bb:cc:dd:ee  -                    14   ok
+  30  215.300  Data                  0     02:11:22:33:44:55  02:aa:bb:cc:dd:ee   156   ok
+  31  216.800  Data                  1     02:11:22:33:44:55  02:aa:bb:cc:dd:ee   156   ok
+  32  217.100  ACK                   0     02:aa:bb:cc:dd:ee  -                    14   ok
+  33  217.500  Data                  0     02:11:22:33:44:55  02:aa:bb:cc:dd:ee   156   ok
+  34  217.800  ACK                   0     02:aa:bb:cc:dd:ee  -                    14   ok
+  35  218.200  Data                  0     02:11:22:33:44:55  02:aa:bb:cc:dd:ee   156   ok
+  36  218.500  ACK                   0     02:aa:bb:cc:dd:ee  -                    14   ok

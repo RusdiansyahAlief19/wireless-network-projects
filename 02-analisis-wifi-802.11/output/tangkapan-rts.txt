@@ -1,0 +1,18 @@
+$ python -B wifi_frames.py buat-dcf h4.pcap --n 4 --tipe tersembunyi --durasi 0.5
+2397 frame ditulis ke h4.pcap; sukses=793 percobaan=1604 tabrakan=810
+
+$ python -B wifi_frames.py ringkas h4.pcap
+  Data                     1604
+  ACK                       793
+total 2397; data 1604; data retry 764 (47.63%); FCS salah 0
+
+$ python -B wifi_frames.py buat-dcf h4rts.pcap --n 4 --tipe tersembunyi --durasi 0.5 --rts
+4552 frame ditulis ke h4rts.pcap; sukses=1010 percobaan=1522 tabrakan=512
+
+$ python -B wifi_frames.py ringkas h4rts.pcap
+  RTS                      1522
+  CTS                      1010
+  Data                     1010
+  ACK                      1010
+total 4552; data 1010; data retry 0 (0.00%); FCS salah 0
+

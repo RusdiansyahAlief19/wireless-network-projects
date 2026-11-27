@@ -1,0 +1,30 @@
+$ python -B wifi_dcf.py jalankan --n 4 --tipe tersembunyi
+n=4 payload=1500 laju=54 dasar topologi=tersembunyi durasi=5.0s seed=1
+sukses=8017 percobaan=15911 tabrakan=7893 drop=457
+throughput agregat=19.241 Mb/s  peluang tabrak=0.4961  Jain=0.997
+
+$ python -B wifi_dcf.py jalankan --n 4 --tipe tersembunyi --rts
+n=4 payload=1500 laju=54 RTS/CTS topologi=tersembunyi durasi=5.0s seed=1
+sukses=10236 percobaan=14646 tabrakan=4410 drop=64
+throughput agregat=24.566 Mb/s  peluang tabrak=0.3011  Jain=0.959
+
+$ python -B wifi_dcf.py jalankan --n 4 --tipe tersembunyi --payload 200
+n=4 payload=200 laju=54 dasar topologi=tersembunyi durasi=5.0s seed=1
+sukses=22215 percobaan=32689 tabrakan=10474 drop=284
+throughput agregat=7.109 Mb/s  peluang tabrak=0.3204  Jain=0.999
+
+$ python -B wifi_dcf.py jalankan --n 4 --tipe tersembunyi --payload 200 --rts
+n=4 payload=200 laju=54 RTS/CTS topologi=tersembunyi durasi=5.0s seed=1
+sukses=16810 percobaan=24239 tabrakan=7429 drop=82
+throughput agregat=5.379 Mb/s  peluang tabrak=0.3065  Jain=0.990
+
+$ python -B wifi_dcf.py jalankan --n 4 --tipe penuh
+n=4 payload=1500 laju=54 dasar topologi=penuh durasi=5.0s seed=1
+sukses=12317 percobaan=16057 tabrakan=3739 drop=0
+throughput agregat=29.561 Mb/s  peluang tabrak=0.2329  Jain=0.999
+
+$ python -B wifi_dcf.py jalankan --n 4 --tipe penuh --rts
+n=4 payload=1500 laju=54 RTS/CTS topologi=penuh durasi=5.0s seed=1
+sukses=10829 percobaan=14134 tabrakan=3305 drop=0
+throughput agregat=25.990 Mb/s  peluang tabrak=0.2338  Jain=1.000
+

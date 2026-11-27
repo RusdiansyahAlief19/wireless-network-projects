@@ -1,0 +1,20 @@
+$ python -B nirkabel.py klasifikasi
+klasifikasi: penalti = sum bobot x kekurangan (jangkauan, efisiensi daya, laju, mobilitas) + bobot x kelebihan biaya; kategori penalti terkecil dipilih (seri: biaya terendah)
+profil ordinal (1 rendah ... 4 sangat tinggi) adalah penilaian penyusun yang mengikuti Tabel 1.6 modul; mobilitas adalah tambahan penyusun
+Skenario                               pilihan       WPAN     WLAN     WWAN    LPWAN  Satelit
+S1 Akses internet gedung kuliah        WLAN          5.00     0.00     0.00     6.00     2.00
+S2 Pelacakan aset laboratorium         WPAN          0.00     1.00     2.50     2.00     3.00
+S3 Smart parking                       LPWAN         5.00     5.00     3.50     0.00     4.00
+S4 Shuttle bus kampus                  WWAN         10.00     7.00     0.00     8.00     3.00
+S5 Kampus cabang terpencil             Satelit       6.00     5.00     2.00     4.00     0.00
+S6 Kamera pengawas halaman parkir      WLAN          4.00     1.00     1.00     4.00     3.00
+A Tinggi muka air sungai               LPWAN         5.00     5.00     3.50     0.00     4.00
+B Sensor ruang rapat                   WPAN          0.00     1.50     3.50     3.00     4.00
+C Telemetri kendaraan lintas wilayah   WWAN         10.00     7.00     0.00     8.00     3.00
+sensitivitas terhadap bobot: skenario yang pilihannya berubah
+  semua bobot 1                            tidak ada perubahan
+  biaya diutamakan (bobot biaya 4)         tidak ada perubahan
+  laju diutamakan (bobot laju 4)           tidak ada perubahan
+  daya diutamakan (bobot efisiensi 4)      tidak ada perubahan
+  jangkauan diutamakan (bobot jangkauan 4) S6: WLAN -> WWAN
+RINGKAS {"bobot": [2, 1, 2, 1, 2], "pilihan": {"A Tinggi muka air sungai": {"penalti": {"LPWAN": 0.0, "Satelit": 4.0, "WLAN": 5.0, "WPAN": 5.0, "WWAN": 3.5}, "pilihan": "LPWAN"}, "B Sensor ruang rapat": {"penalti": {"LPWAN": 3.0, "Satelit": 4.0, "WLAN": 1.5, "WPAN": 0.0, "WWAN": 3.5}, "pilihan": "WPAN"}, "C Telemetri kendaraan lintas wilayah": {"penalti": {"LPWAN": 8.0, "Satelit": 3.0, "WLAN": 7.0, "WPAN": 10.0, "WWAN": 0.0}, "pilihan": "WWAN"}, "S1 Akses internet gedung kuliah": {"penalti": {"LPWAN": 6.0, "Satelit": 2.0, "WLAN": 0.0, "WPAN": 5.0, "WWAN": 0.0}, "pilihan": "WLAN"}, "S2 Pelacakan aset laboratorium": {"penalti": {"LPWAN": 2.0, "Satelit": 3.0, "WLAN": 1.0, "WPAN": 0.0, "WWAN": 2.5}, "pilihan": "WPAN"}, "S3 Smart parking": {"penalti": {"LPWAN": 0.0, "Satelit": 4.0, "WLAN": 5.0, "WPAN": 5.0, "WWAN": 3.5}, "pilihan": "LPWAN"}, "S4 Shuttle bus kampus": {"penalti": {"LPWAN": 8.0, "Satelit": 3.0, "WLAN": 7.0, "WPAN": 10.0, "WWAN": 0.0}, "pilihan": "WWAN"}, "S5 Kampus cabang terpencil": {"penalti": {"LPWAN": 4.0, "Satelit": 0.0, "WLAN": 5.0, "WPAN": 6.0, "WWAN": 2.0}, "pilihan": "Satelit"}, "S6 Kamera pengawas halaman parkir": {"penalti": {"LPWAN": 4.0, "Satelit": 3.0, "WLAN": 1.0, "WPAN": 4.0, "WWAN": 1.0}, "pilihan": "WLAN"}}, "sensitif": {"biaya diutamakan (bobot biaya 4)": [], "daya diutamakan (bobot efisiensi 4)": [], "jangkauan diutamakan (bobot jangkauan 4)": ["S6: WLAN -> WWAN"], "laju diutamakan (bobot laju 4)": [], "semua bobot 1": []}}

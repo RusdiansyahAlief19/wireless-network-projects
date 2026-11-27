@@ -1,0 +1,19 @@
+$ python -B nirkabel.py blok
+blok: sumber -> ADC (sampling dan kuantisasi) -> modulasi -> kanal berderau -> demodulasi -> tujuan; bit eror tidak dapat dihindari sepenuhnya
+ bit   level    SQNR terukur (dB)   6,02 b + 1,76 (dB)
+   3       8                19.10                19.82
+   8     256                49.80                49.92
+  12    4096                73.96                74.00
+laju mentah suara 4 kHz: fs = 8 kHz, 8 bit/sampel = 64 kbps
+laju mentah suara 4 kHz: fs = 8 kHz, 12 bit/sampel = 96 kbps
+aliasing: nada f dicuplik pada fs = 8 kHz tampak pada |f - k fs| terkecil
+  f =  1000 Hz -> tampak  1000 Hz
+  f =  3000 Hz -> tampak  3000 Hz
+  f =  4000 Hz -> tampak  4000 Hz
+  f =  5000 Hz -> tampak  3000 Hz  (di atas Nyquist 4 kHz)
+  f =  7000 Hz -> tampak  1000 Hz  (di atas Nyquist 4 kHz)
+ Eb/N0 (dB)   BER terukur   BER teori Q(sqrt(2 Eb/N0))   kode ulang 3 (teori)
+          0       0.07873                     0.078650               0.017584
+          4       0.01287                     0.012501               0.000465
+          8       0.00018                     0.000191               0.000000
+RINGKAS {"adc": {"12": {"level": 4096, "sqnr": 73.96, "teori": 74.0}, "3": {"level": 8, "sqnr": 19.1, "teori": 19.82}, "8": {"level": 256, "sqnr": 49.8, "teori": 49.92}}, "alias": {"1000": 1000, "3000": 3000, "4000": 4000, "5000": 3000, "7000": 1000}, "ber": {"0": {"mc": 0.07873, "teori": 0.07865, "ulang3": 0.017584}, "4": {"mc": 0.01287, "teori": 0.012501, "ulang3": 0.000465}, "8": {"mc": 0.00018, "teori": 0.000191, "ulang3": 0.0}}, "laju": {"12": 96000, "8": 64000}}
