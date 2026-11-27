@@ -1,8 +1,8 @@
 # Wireless Network Projects
 
 Kumpulan proyek analisis **jaringan nirkabel** berbasis simulasi dan perhitungan. Setiap proyek dikerjakan dengan cara
-yang sama: tulis prediksi dari teori terlebih dahulu, jalankan model atau simulasi, lalu bandingkan dan jelaskan
-selisihnya. Semua angka di repo ini berasal dari eksekusi nyata, dan setiap angka disertai screenshot terminal sebagai
+yang sama: jalankan model atau simulasi, baca hasilnya, lalu jelaskan. Proyek 01 dan 02 juga mencatat prediksi dari teori
+sebelum eksekusi dan membandingkannya dengan hasil. Semua angka di repo ini berasal dari eksekusi nyata, dan setiap angka disertai screenshot terminal sebagai
 bukti.
 
 | # | Proyek | Topik utama |
